@@ -1,0 +1,7 @@
+gymnasium[classic-control]
+gymnasium[box2d]
+numpy
+tqdm
+torch
+stable-baselines3
+rich
